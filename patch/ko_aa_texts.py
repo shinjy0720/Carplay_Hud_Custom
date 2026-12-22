@@ -156,7 +156,7 @@ ABOUT_LINES = [
     ("NBT-AAD: native wireless Android Auto", "NBT-AAD: 네이티브 무선 Android Auto"),
     ("Developed by ", "개발: "),
     ("Contributors: ", "기여자: "),
-    ("Free of charge. If you paid for it, you were scammed.", "무료입니다. 돈을 내고 받았다면 사기를 당한 것입니다."),
+    ("Free of charge. If you paid for it, you were scammed.", "무료 배포 프로그램이며 판매하지 않습니다. 구매하셨다면 공식 배포처에서 무료로 받으실 수 있습니다."),
 ]
 
 # NbtAad.xml 고정 라벨: (정규식, 바꿀 text) — 각 정규식은 정확히 한 번 맞아야 한다(아니면 원본이 바뀐 것이니 중단)
