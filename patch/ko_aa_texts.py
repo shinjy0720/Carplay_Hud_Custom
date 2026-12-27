@@ -21,6 +21,15 @@ import xml.etree.ElementTree as ET
 KO = {
     # v1.9.133 (2026-12-16): 설정 페이지 재구성으로 생긴 문구
     57: "Android Auto 에서 iDrive 라디오 보기",
+    58: "엔터테인먼트 오디오 48 kHz",                                   # v1.9.134
+    59: "Android Auto 연결 시 오디오 소스를 블루투스로 자동 전환",     # v1.9.134
+    435: "볼륨 막대 모양",                                              # v1.9.134
+    436: "라벨 있음 (BMW 스타일)",
+    438: "클래식 (AA 스타일)",
+    100050: "차량 제조사",                                              # v1.9.134: XML 고정 라벨이 text id 로 옮겨 옴
+    100051: "자동",
+    100052: "즐겨찾기 바 숨기기",
+    100054: "BMW G 시리즈",
     342: "차가 폰을 거부함: 블루투스 오디오를 켜세요(오디오)",
     100001: "롤스로이스 IC High HUD",
     100002: "BMW F 시리즈 6WB HUD",
@@ -143,7 +152,7 @@ KO = {
     340: "차에서 쓸 수 있는 Wi-Fi 없음: USB를 쓰세요",
     341: "Wi-Fi Direct를 쓸 수 없음: SSID 이름을 직접 설정하세요",
     400: "HUD 프로필",
-    404: "G 시리즈/Supra",
+    404: "토요타 수프라 (J29)",  # v1.9.134: "G Series/Supra" → "Toyota Supra (J29)"
     405: "F 시리즈 (6WA)",
     406: "6WB (아직 지원 안 됨)",
     407: "HUD 확장 문자 사용",
@@ -162,8 +171,7 @@ ABOUT_LINES = [
 # NbtAad.xml 고정 라벨: (정규식, 바꿀 text) — 각 정규식은 정확히 한 번 맞아야 한다(아니면 원본이 바뀐 것이니 중단)
 XML_LABELS = [
     (r'(<checkbox action="248" id="249" model="250" text=")Disable Favorites Bar(")', "즐겨찾기 바 숨기기"),
-    (r'(<button action="420" id="461" text=")Car manufacturer(")', "차량 제조사"),
-    (r'(<hmiState id="18" parentId="14" text=")Car manufacturer(")', "차량 제조사"),
+    # v1.9.134: '차량 제조사' 버튼·화면은 text id(100050, 모델 442)로 옮겨 가 KO 에서 번역
     (r'(<radiobutton action="421" id="462" model="450" text=")Auto(")', "자동"),
     (r'(<label id="172" model="164" text=")RHMI app:(")', "iDrive 앱:"),
 ]
