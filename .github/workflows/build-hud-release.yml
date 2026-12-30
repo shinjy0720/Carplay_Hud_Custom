@@ -47,13 +47,13 @@ jobs:
       IN_UPSTREAM_ZIP: ${{ github.event.inputs.upstream_zip }}
       IN_VERSION: ${{ github.event.inputs.version }}
     steps:
-      # 2026-12-16: this build moved out of MINI-Custom-App-Installer. The installer repo is the base (shared tools: tools/qa, usb,
+      # 2026-12-16: this build moved out of MINI_Custom_Installer. The installer repo is the base (shared tools: tools/qa, usb,
       # adas camera DB, art_pf, hudfont…), this repo's patch chain / upstream zips / release notes go over it, and the HUD defaults
       # file (shared with the Android Auto build) comes from AA_HUD_CUSTOM, so every script runs in the layout it was written for.
-      - name: Checkout MINI-Custom-App-Installer (the base)
+      - name: Checkout MINI_Custom_Installer (the base)
         uses: actions/checkout@v4
         with:
-          repository: shinjy0720/MINI-Custom-App-Installer
+          repository: shinjy0720/MINI_Custom_Installer
       - name: Checkout this repo
         uses: actions/checkout@v4
         with:
